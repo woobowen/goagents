@@ -1,0 +1,18 @@
+server:
+  port: 8080
+
+openai:
+  api_key: "你的真实api"
+  model: "DeepSeek-V3.2"
+  base_url: "https://vip.dmxapi.com/v1"
+  temperature: 0.2
+  # api_key can be set here or provided via OPENAI_API_KEY
+
+defaults:
+  language: Go
+  duration: 7天
+  unknown_value: 不愿意透露
+
+pretest:
+  default_count: 20
+  max_count: 50

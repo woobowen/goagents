@@ -1,0 +1,27 @@
+package api
+
+var zhCNMessages = map[string]string{
+	"invalid_json_body":                  "请求体不是合法的 JSON。",
+	"invalid_json_multiple":              "请求体包含多个 JSON 值。",
+	"age_negative":                       "年龄不能为负数。",
+	"language_empty":                     "language 不能为空。",
+	"duration_empty":                     "duration 不能为空。",
+	"question_count_invalid":             "出题数量必须为正整数。",
+	"knowledge_point_empty":              "knowledge_point 不能为空。",
+	"streaming_unsupported":              "当前服务不支持流式响应。",
+	"upstream_error":                     "上游服务暂时不可用，请稍后再试。",
+	"method_not_allowed":                 "请求方法不被允许。",
+	"internal_error":                     "服务异常，请稍后再试。",
+	"sse_analysis_running":               "正在分析用户画像。",
+	"sse_analysis_finished":              "用户画像分析成功。",
+	"sse_plan_running":                   "正在生成学习计划。",
+	"sse_plan_finished":                  "学习计划生成成功。",
+	"sse_pretest_running":                "正在生成学前测。",
+	"sse_pretest_finished":               "学前测生成成功。",
+	"sse_knowledge_quiz_running":         "正在生成知识点小测试。",
+	"sse_knowledge_quiz_finished":        "知识点小测试生成成功。",
+	"sse_knowledge_explanation_running":  "正在生成知识点讲解内容。",
+	"sse_knowledge_explanation_finished": "知识点讲解内容生成成功。",
+	"sse_knowledge_mindmap_running":      "正在生成讲解思维导图。",
+	"sse_knowledge_mindmap_finished":     "讲解思维导图生成成功。",
+}
